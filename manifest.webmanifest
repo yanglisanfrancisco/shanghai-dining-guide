@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "A table in Shanghai",
+  "short_name": "Shanghai tables",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "en",
+  "theme_color": "#3e5b4b",
+  "background_color": "#f6f2e9",
+  "description": "An independent Shanghai dining guide. GF options require kitchen confirmation.",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
