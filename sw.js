@@ -1,4 +1,4 @@
-const BUILD = "410a1529b107b463";
+const BUILD = "6de0a3e51d6fd1fc";
 const BASE = new URL("./", self.location.href);
 const PREFIX = `shanghai-dining:${BASE.href}:`;
 const CACHE = PREFIX + BUILD;
